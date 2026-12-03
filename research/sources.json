@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "L'enfant coeur et coeur",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "11:30-14:30, 18:00-22:00",
+      "火曜日の営業時間": "11:30-14:30, 18:00-22:00",
+      "水曜日の営業時間": "11:30-14:30, 18:00-22:00",
+      "木曜日の営業時間": "11:30-14:30, 18:00-22:00",
+      "金曜日の営業時間": "11:30-14:30, 18:00-22:00",
+      "土曜日の営業時間": "11:30-14:30, 18:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=7443728235856872864"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=7443728235856872864",
+    "https://tabelog.com/chiba/A1202/A120201/12063817/",
+    "https://www.instagram.com/lenfant_coeuretcoeur_tsudanuma/"
+  ],
+  "photoSource": {
+    "folder": "1oCBkli03-0b1zB0SWVzZEBIOTciz4x6Y",
+    "hero": {
+      "driveId": "14gUBHKmo5MG8g8XvxOtQoPtRrTDqgbzs",
+      "title": "640x640_rect_e04b8609386adbf723424a0f2f6aed4d.jpg",
+      "width": 640,
+      "height": 512
+    },
+    "detail": {
+      "driveId": "16zQblLRj8t72fqff31wnvON5ixgEQQVu",
+      "title": "640x640_rect_f88928af8797e75c8aa45112e2cf0d27.jpg",
+      "width": 640,
+      "height": 359
+    }
+  },
+  "omissions": [
+    "投稿内「日祝休み」と括弧内「日・第2第3月曜」で不一致。Google日休を採用、追加月休を予約先確認とする。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
